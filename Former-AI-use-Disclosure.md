@@ -10,4 +10,5 @@ Rather than that creating a massive scandal that ends with me being accused of v
 # AI Policy for development going forward
 
 AI is only permitted related to Talid if it is for touch ups to existing work. And I mean _touch ups_.
+
 The use of AI for generating images, sounds, or code is not allowed in this project.
