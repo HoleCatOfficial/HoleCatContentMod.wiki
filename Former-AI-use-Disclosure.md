@@ -6,3 +6,8 @@ I have made a commitment to avoid AI where possible in the future by using human
 
 That said, I don't do the greatest job cleaning up. You may see in this repository fragments of AI programming.
 Rather than that creating a massive scandal that ends with me being accused of vibe coding the entire mod, I choose to simply disclose AI's relation to this work, and how that relationship is dead in the water.
+
+# AI Policy for development going forward
+
+AI is only permitted related to Talid if it is for touch ups to existing work. And I mean _touch ups_.
+The use of AI for generating images, sounds, or code is not allowed in this project.
