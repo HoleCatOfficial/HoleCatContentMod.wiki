@@ -1,0 +1,8 @@
+# AI Disclosure
+
+Talid, in its early-to-mid development, relied heavily on a Large Language Model to prop up code that I did not fully understand. It fueled a dependency in me on that LLM to be able to code, and it hampered me severely for over a year. As my understanding of programming increased, I was able to start pulling myself away.
+
+I have made a commitment to avoid AI where possible in the future by using human resources such as the tmod discord programming help channel, and most importantly, not attempting to do things that are above my skill level.
+
+That said, I don't do the greatest job cleaning up. You may see in this repository fragments of AI programming.
+Rather than that creating a massive scandal that ends with me being accused of vibe coding the entire mod, I choose to simply disclose AI's relation to this work, and how that relationship is dead in the water.
